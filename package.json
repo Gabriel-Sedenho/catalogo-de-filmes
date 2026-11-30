@@ -1,0 +1,25 @@
+{
+  "name": "catalogo-de-filmes",
+  "version": "1.0.0",
+  "description": "catalogo de lançamentos no cinema em 2026, usando html5 e css3",
+  "keywords": [
+    "HTML",
+    "CSS",
+    "HTML-Semântico",
+    "tabela",
+    "filmes",
+    "lançamentos",
+    "cinema",
+    "acessibilidade"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "http://github.com/endereco-do-meu-repositorio"
+  },
+  "license": "ISC",
+  "author": "Gabriel",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
