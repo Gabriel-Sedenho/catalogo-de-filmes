@@ -12,7 +12,7 @@ elenco: Andrew Koji, Noah Centineo, Callina Liang
 sinopse: Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!
 data de lançamento: 15/10/2026
 periodo em cartaz: Outubro de 2026
-Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/wgeXFqlISzc?si=38WvkVYZYfXU1A1u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/m6EymbVlvHk?si=S890a8_l3kdcz49X" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Godzilla Minus Zero
 elenco: Ryunosuke Kamiki, Minami Hamabe, Hidetaka Yoshioka, Min Tanaka
