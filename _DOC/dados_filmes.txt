@@ -5,20 +5,21 @@ elenco: Tom Holland, Sadie Sink, Zendaya, Jacob Batalon
 sinopse: É um novo dia para Peter Parker. Combatendo o crime em tempo integral como Homem-Aranha em um mundo que não se lembra mais dele e lidando com a pressão de ver seus antigos amigos seguirem em frente sem sua presença, Peter passa por uma mudança que talvez nem ele tenha o poder de controlar. Mas essa transformação também pode ser a única coisa capaz de deter uma surpreendente nova ameaça à cidade e às pessoas que ele ama: um poderoso vilão que ninguém sequer consegue enxergar.
 data de lançamento: 29/07/2026
 periodo em cartaz: Setembro de 2027
-
+Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/bwt2-nyEP0A?si=GG_YL1HrvWvb3Jji" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Street Fighter
 elenco: Andrew Koji, Noah Centineo, Callina Liang
 sinopse: Em 1993, os lutadores Ryu e Ken Masters são colocados de volta no combate quando a misteriosa Chun-Li os recruta para o próximo Torneio Street Fighter: uma brutal briga de socos, destino e fúria. Entretanto, por trás desse campeonato, se esconde uma conspiração mortal que os força a encarar um ao outro e os demônios do passado. E se eles não fizerem, é game over!
 data de lançamento: 15/10/2026
 periodo em cartaz: Outubro de 2026
+Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/wgeXFqlISzc?si=38WvkVYZYfXU1A1u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 Godzilla Minus Zero
 elenco: Ryunosuke Kamiki, Minami Hamabe, Hidetaka Yoshioka, Min Tanaka
 sinopse: A guerra reduziu o Japão a zero, e o Godzilla mergulhou-o no negativo. Passaram-se dois anos desde então, e o país tem enfrentado lutas agonizantes para alcançar a recuperação e, finalmente, voltar à vida normal. No momento em que a humanidade conseguiu se agarrar a uma paz conquistada com dificuldade, surge uma nova ameaça, esmagando a esperança num instante.
 data de lançamento: 05/11/2026
 periodo em cartaz: Novembro de 2026
-
+Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/sd16LovUaEA?si=Id7sB_IcB9bcGcNK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 -- Lançamento --
 
@@ -27,3 +28,4 @@ elenco: Robert Downey Jr., Chris Evans, Chris Hemsworth
 sinopse: Heróis icônicos de três universos diferentes são colocados em rota de colisão mortal e enfrentam uma ameaça existencial sem precedentes, diferente de tudo que já vivenciaram antes.
 data de lançamento: 16/12/2026
 periodo em cartaz: Dezembro de 2026
+Trailer: <iframe width="560" height="315" src="https://www.youtube.com/embed/OCvR-nay2K0?si=LuxfVcfBGMmpr7dH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
