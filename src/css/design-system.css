@@ -1,13 +1,13 @@
 :root {
   /* Cores */
-  --bg-page: #8a2be2;
+  --bg-page: #87a7e6;
   --bg-table: #141922;
   --bg-header: #141922;
-  --bg-surface-elevated: #1c2330;
+  --bg-surface-elevated: #2e3b53;
   --bg-row-hover: #202938;
   --text-primary: #f4f6fa;
   --text-secondary: #b6c0d1;
-  --border-primary: #e50914;
+  --border-primary: #006eff;
   --border-subtle: #283244;
 
   /* Tipografia */
