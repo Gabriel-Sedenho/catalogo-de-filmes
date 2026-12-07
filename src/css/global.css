@@ -6,3 +6,18 @@ body {
   color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
 }
+
+.header {
+  background-color: var(--bg-surface);
+  border-bottom: 2px solid var(--accent-primary);
+  padding: var(--space-6) var(--space-4);
+  text-align: center;
+}
+
+.header__title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
