@@ -30,3 +30,11 @@ main {
   text-transform: uppercase;
   color: var(--text-primary);
 }
+
+table {
+  width: 500px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
