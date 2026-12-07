@@ -135,6 +135,25 @@ td {
   font-weight: 500;
 }
 
+.lancamento td:nth-child(2),
+.lancamento td:nth-child(4) {
+  color: var(--text-color);
+  font-weight: 300;
+  font-size: var(--text-base);
+}
+
+
+
+.lancamento td:nth-child(5){
+  color: var(--text-color);
+  font-weight: 900;
+  font-size: var(--text-xl);
+}
+
+.table-lancamento caption{
+  color: var(--title-color);
+  background-color: var(--lanc-header);
+}
 /* Responsividade */
 @media (max-width: 1100px) {
   table {
