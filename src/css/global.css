@@ -53,6 +53,11 @@ caption {
   border-bottom: 1px solid var(--border-subtle);
 }
 
+td {
+  border-collapse: collapse;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
 .table-header th {
   background-color: var(--bg-surface-elevated);
   color: var(--text-secondary);
