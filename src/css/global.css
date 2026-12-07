@@ -148,3 +148,27 @@ td {
   }
 }
 
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem;
+  }
+
+  .header__title {
+    font-size: var(--text-lg);
+  }
+
+  main {
+    padding: 1.25rem 0.75rem;
+    gap: 1.5rem;
+  }
+
+  caption {
+    font-size: var(--text-base);
+    padding: 0.75rem 1rem;
+  }
+
+  .table-header th {
+    padding: 0.5rem 0.75rem;
+  }
+
+}
