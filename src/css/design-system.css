@@ -10,6 +10,11 @@
   --border-primary: #006eff;
   --border-subtle: #283244;
 
+  /* Cores lançamento */
+  --lanc-header: #fffb00;
+  --text-color: #e9b200;
+  --title-color: #807300;
+
   /* Tipografia */
   --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --text-xs: 0.75rem;
