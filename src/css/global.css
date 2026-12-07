@@ -180,3 +180,22 @@ td {
     max-width: 180px;
   }
 }
+
+@media (max-width: 480px) {
+  .header__title {
+    font-size: var(--text-base);
+  }
+
+  main {
+    padding: 1rem 0.5rem;
+    gap: 1rem;
+  }
+
+  .table-body td:first-child img {
+    width: calc(var(--poster-width) * 0.6);
+  }
+
+  .table-body iframe {
+    max-width: 150px;
+  }
+}
