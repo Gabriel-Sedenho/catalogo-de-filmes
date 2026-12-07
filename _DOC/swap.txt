@@ -1,20 +1,30 @@
----------------------------------------------
-tarefas prontas
-
+------------------------------------------------------
+Projeto: Catálogo de Filmes
+------------------------------------------------------
  - Criar o projeto com estruturação json (npm init)
  - Criar um repositório público no GitHub
  - Fazer comits utilizando os verbos corretos
-
+ - Informações públicas sobre os Filme/Séries: 
+  https://www.themoviedb.org/
 ------------------------------------------------------
-Separação de arquivos por responsabilidades:
-------------------------------------------------------
-SRC --> Pasta 
 
-img--> Cartaz (imagens)
+Exemplos de commits: 
 
+• feat: (nova funcionalidade)
+feat: adiciona coluna de ano de lançamento na tabela de filmes
 
-audio --> Audio IA da transcrição (arquivo interno)
+• fix: (correção de bug)
+fix: corrige alinhamento das células na listagem de títulos
 
+• refactor: (reestruturação do código sem mudar o comportamento visual ou funcional)
+refactor: substitui tags div por estrutura semântica de tabela HTML
+
+• style: (formatação visual, CSS ou identação, sem alterar a lógica)
+style: aplica cores alternadas nas linhas da tabela
+
+• chore: (tarefas de manutenção, organização ou arquivos auxiliares)
+chore: atualiza lista de filmes no arquivo de dados inicial 
+ 
 ------------------------------------------------------
 Conteúdo:
 ------------------------------------------------------
@@ -26,3 +36,23 @@ Conteúdo:
  - Data de Lançamento 
  - Período em Cartaz 
  - Narração da sinópse (Transcrever texto com IA) 
+------------------------------------------------------
+Separação de arquivos por responsabilidades:
+------------------------------------------------------
+SRC --> Pasta 
+
+img--> Cartaz (imagens)
+
+
+audio --> Audio IA da transcrição (arquivo interno)
+css --> Estilização:
+ - Criar variáveis (design system) 
+ - Reset do sistema 
+ - Estruturar com a quantidade de arquivos necessários
+ - Criar classes utilizando metodologia BEM
+------------------------------------------------------
+Arquivo HTML 
+ - Semântico
+ - Atributos de acessibilidade (aria-label)
+ - Tabelas para organização de dados (atributos scope)
+ - Meta TAG description 
